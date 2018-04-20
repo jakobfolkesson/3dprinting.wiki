@@ -1,4 +1,4 @@
-tried to print 
+tried to print after rubing bed with alcohol
 
 C:\Users\jakobfolkesson\Desktop\module4ss\coffe\coffelid_PLA_DRAFT.gcode
 
@@ -33,3 +33,13 @@ first layer of support starting, looks ok soo far ?
 
 19 minutes: tried to paus and glue left side of brim down, did not work
 continuing to see what will happen
+
+the nozzle stayed ad 2 cm above the bed.
+ruining everything
+
+
+trying to print again ( no alcohol rubbing)
+
+nozzle 215*
+bed 68*
+speed 90%
