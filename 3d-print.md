@@ -53,3 +53,7 @@ pushed the snag down with a spachula
 layer 3
 
 
+40 min
+all is wel
+3mm printed (2.6)
+
