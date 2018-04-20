@@ -57,3 +57,5 @@ layer 3
 all is wel
 3mm printed (2.6)
 
+52 min 3.79mm
+all looks well
