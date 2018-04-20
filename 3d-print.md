@@ -1,0 +1,21 @@
+moved the PID slightly down
+recalibrated z
+recalibrated bed
+manualy changed bed 
+front 20~30 um
+left 20~30 um
+live adjusted z -0.800 mm
+
+clear with alcohol then, trying to print 
+
+C:\Users\jakobfolkesson\Desktop\module4ss\coffe\coffelid_PLA_DRAFT.gcode
+
+nozzle 215
+bed 55
+speed: 100%
+
+-8 minutes in
+looks great!
+completely level brim
+
+
