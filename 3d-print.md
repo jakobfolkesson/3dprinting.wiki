@@ -2,8 +2,8 @@ moved the PID slightly down
 recalibrated z
 recalibrated bed
 manualy changed bed 
-front 20~30 um
-left 20~30 um
+front 20 ~ 30 um
+left 20 ~ 30 um
 live adjusted z -0.800 mm
 
 clear with alcohol then, trying to print 
@@ -34,7 +34,13 @@ trying to print with brim again.
 
 - 
 first small print loosened, seams to be able to recover. no acction taken
+loosened when writing the support,
 
+left side -> closer to front side.
 
+trying to print without brim
 
+with front -20 um
+
+6 min in, past centern, all seams well
 
