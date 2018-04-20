@@ -25,4 +25,16 @@ coffelid-no-brim_PLA_DRAFT.gcode
 
 since the brim doesn't seam to be the problem
 
+as soon as it got close to the center, the ends of support did not get attached to the bed but got stuck everywhere.
+manually changed bed 
+front 0 um
+left 0 um
+
+trying to print with brim again.
+
+- 
+first small print loosened, seams to be able to recover. no acction taken
+
+
+
 
