@@ -18,4 +18,11 @@ speed: 100%
 looks great!
 completely level brim
 
+the support got meshed up on the left side as soon as it started printing.
+
+trying to print 
+coffelid-no-brim_PLA_DRAFT.gcode
+
+since the brim doesn't seam to be the problem
+
 
