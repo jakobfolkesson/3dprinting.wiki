@@ -43,3 +43,38 @@ trying to print again ( no alcohol rubbing)
 nozzle 215*
 bed 68*
 speed 90%
+
+
+loosened within 2 minutes
+
+trying again (rub with alcohol)
+
+nozzle 226
+bed 69
+speed 90
+
+
+brim starting to loosen between (50,55) (50,105) spreading towards (100,105) tried to squeez it down towards the heat bed with moderate result
+
+13 min
+starting to print support
+
+27 min
+first layer done
+
+speed 100%
+
+40 minutes in
+
+support edges got higher up then rest of support
+support edge got stuck on a screw near the nozzle
+tore the whole thing appart
+
+
+tried to print after rubing bed with alcohol
+C:\Users\jakobfolkesson\Desktop\module4ss\coffe\coffelid_PLA_DRAFT.gcode
+
+nozzle 222
+bed 68
+speed 100
+
