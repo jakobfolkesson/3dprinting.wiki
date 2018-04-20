@@ -44,3 +44,12 @@ with front -20 um
 
 6 min in, past centern, all seams well
 
+13 min in, a snag, close to the hole right side front side
+
+pushed the snag down with a spachula
+
+
+19 min in, all is well
+layer 3
+
+
